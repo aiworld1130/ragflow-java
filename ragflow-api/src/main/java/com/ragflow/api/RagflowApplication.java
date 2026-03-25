@@ -1,0 +1,12 @@
+package com.ragflow.api;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class RagflowApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(RagflowApplication.class, args);
+    }
+}
+

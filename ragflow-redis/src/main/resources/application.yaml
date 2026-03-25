@@ -1,0 +1,10 @@
+
+spring:
+  profiles:
+    default: dev
+  data:
+    redis:
+      host: ${ragflow.redis.host}
+      port: ${ragflow.redis.port}
+      password: ${ragflow.redis.password}
+      database: ${ragflow.redis.database}
